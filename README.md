@@ -268,6 +268,8 @@ Allows detailed customer-level analysis by drilling into specific records and fi
 
 Consolidates major banking KPIs into a single executive dashboard for quick business monitoring.
 
+<img width="1920" height="1080" alt="Screenshot (279)" src="https://github.com/user-attachments/assets/a928de02-3219-4b5c-ab35-239648f6061a" />
+
 ---
 
 
@@ -280,9 +282,6 @@ Consolidates major banking KPIs into a single executive dashboard for quick busi
 - Identify customer segments based on income levels.
 - Evaluate processing fees and customer engagement.
 - Support strategic decision-making using interactive dashboards.
-
-<img width="1920" height="1080" alt="Screenshot (279)" src="https://github.com/user-attachments/assets/a928de02-3219-4b5c-ab35-239648f6061a" />
-
 
 ---
 
